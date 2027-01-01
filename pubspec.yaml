@@ -18,7 +18,7 @@ dependencies:
   isar_community_flutter_libs: ^3.3.2
 
   # Storage & paths
-  path_provider: ^2.1.5
+  path_provider: ^2.1.7
   shared_preferences: ^2.3.2
 
   # Date & time
